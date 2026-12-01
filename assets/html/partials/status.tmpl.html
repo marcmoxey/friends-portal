@@ -1,0 +1,9 @@
+{{define "status"}}
+{{if eq . "up"}}
+  <span class="status status-up"> Online</span>
+{{else if eq . "down"}}
+  <span class="status status-down">xDown</span>
+{{else}}
+  <span class="status status-unknown">Checking…</span>
+{{end}}
+{{end}}

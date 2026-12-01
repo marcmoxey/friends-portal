@@ -14,6 +14,8 @@ func home(w http.ResponseWriter, r *http.Request) {
 	files := []string{
 		"./assets/html/base.tmpl.html",
 		"./assets/html/pages/home.tmpl.html",
+		"./assets/html/partials/card.tmpl.html",
+		"./assets/html/partials/status.tmpl.html",
 	}
 	ts, err := template.ParseFiles(files...)
 	if err != nil {

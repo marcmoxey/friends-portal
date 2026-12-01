@@ -1,0 +1,9 @@
+ {{define "card"}}
+<a class="card" href="{{.URL}}">
+  <span class="card-icon" aria-hidden="true">{{.Icon}}</span>
+  <h2 class="card-title">{{.Title}}</h2>
+  <p class="card-desc">{{.Description}}</p>
+  <p class="card-app">{{.App}}</p>
+  {{template "status" .Status}}
+</a>
+{{end}}
